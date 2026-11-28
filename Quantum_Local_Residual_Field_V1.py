@@ -24,9 +24,9 @@ set_num_threads(4)
  
 
 FILES = (
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4728_k95.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4728_k95_loto_2986.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4728_k95_loto_plus_1742.csv"),
+    Path("/data/loto7_4728_k95.csv"),
+    Path("/data/loto7_4728_k95_loto_2986.csv"),
+    Path("/data/loto7_4728_k95_loto_plus_1742.csv"),
 )
 
 
@@ -1072,7 +1072,7 @@ Ucenje lokalnog modela za test.
 Test NLL: 16.549911 | globalni bez lokalnog polja: 16.549115
 Zavrsno ucenje: svi istorijski prelazi.
 NEXT: tacan maksimum dinamickim programiranjem.
-NEXT: [6, 9, 21, 28, 30, 38, 39]
+NEXT: [6, x, 21, y, 30, z, 39]
 
 CSV: loto7_4728_k95_loto_2986.csv
 Hronolosko ucenje globalnog modela.
@@ -1085,7 +1085,7 @@ Ucenje lokalnog modela za test.
 Test NLL: 16.549579 | globalni bez lokalnog polja: 16.549597
 Zavrsno ucenje: svi istorijski prelazi.
 NEXT: tacan maksimum dinamickim programiranjem.
-NEXT: [6, 9, 14, 17, 21, 28, 38]
+NEXT: [6, x, 14, y, 21, z, 38]
 
 CSV: loto7_4728_k95_loto_plus_1742.csv
 Hronolosko ucenje globalnog modela.
@@ -1098,7 +1098,7 @@ Ucenje lokalnog modela za test.
 Test NLL: 16.547863 | globalni bez lokalnog polja: 16.546692
 Zavrsno ucenje: svi istorijski prelazi.
 NEXT: tacan maksimum dinamickim programiranjem.
-NEXT: [3, 4, 6, 24, 25, 28, 33]
+NEXT: [3, x, 6, y, 25, z, 33]
 """
 
 
